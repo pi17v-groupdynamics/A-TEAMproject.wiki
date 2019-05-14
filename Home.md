@@ -15,3 +15,6 @@
 Операционная система для смартфонов, планшетов, электронных книг, цифровых проигрывателей, наручных часов, фитнес-браслетов, игровых приставок, ноутбуков, нетбуков, смартбуков, очков Google Glass[3], телевизоров и других устройств (в 2015 году появилась поддержка автомобильных развлекательных систем и бытовых роботов).
 
 ## Требования к проектируемой системе
+### [System Feature “Search Words”](https://github.com/pi17v-groupdynamics/A-TEAMproject/wiki/Srs_TxtEditor#32system-feature-search-words-texteditorinterface)
+### [System Feature “Text Highlight”](https://github.com/pi17v-groupdynamics/A-TEAMproject/wiki/Srs_TxtEditor#34system-feature-text-highlight-texteditorinterface)
+### [System Feature “User Interface” ](https://github.com/pi17v-groupdynamics/A-TEAMproject/wiki/Srs_TxtEditor#35system-feature-user-interface-texteditorinterface)
